@@ -2,7 +2,7 @@
 
 - [Home](Home)
     - [Purpose](Home#purpose)
-    - [Main Features](Home#main-features)
+    - [Key Features](Home#key-features)
     - [Reference Guide Structure](Home#Reference-Guide-Structure)
 - [Document Structure](Document-Structure)
     - [Headings](Document-Structure#headings)

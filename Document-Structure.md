@@ -75,7 +75,7 @@ The result will be:
 > Blockquote text paragraph 2  
 >> Nested blockquote text
 
-> :pencil:&nbsp;**Note:** Blockquotes can include other Markdown elements, such as [text styling](text_styling) and [organizing elements](organizing_elements). Not all elements are supported — you’ll need to experiment to see which ones work.
+> :pencil:&nbsp;**Note:** Blockquotes can include other Markdown elements, such as [text styling](text-styling) and [organizing elements](organizing-elements). Not all elements are supported — you’ll need to experiment to see which ones work.
 
 ## Footnotes
 
